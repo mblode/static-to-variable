@@ -23,17 +23,18 @@ jobs:
           node-version-file: .nvmrc
           cache: npm
       - run: npm ci
-      - name: Require a changeset on PRs
-        # Skip the changesets bot's own "Version Packages" PR: it consumes the
-        # pending changeset by design, so requiring one there always fails.
-        if: github.event_name == 'pull_request' && github.head_ref != 'changeset-release/main'
-        run: npx changeset status --since origin/main
       # This is the Node half of the local `npm run verify` tier. It stays in a
       # separate job so Node and Python verification run in parallel.
       - run: npm run verify:node
       # Build the published package. The web app is covered by typecheck above,
       # not a prod build here.
       - run: npx turbo build --filter=static-to-variable
+
+      - name: Require a changeset on PRs
+        # Skip the changesets bot's own "Version Packages" PR: it consumes the
+        # pending changeset by design, so requiring one there always fails.
+        if: github.event_name == 'pull_request' && github.head_ref != 'changeset-release/main'
+        run: npx changeset status --since origin/main
 
   python:
     runs-on: ubuntu-latest
