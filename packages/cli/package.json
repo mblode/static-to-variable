@@ -1,15 +1,21 @@
 {
   "name": "static-to-variable",
   "version": "0.6.2",
-  "description": "Convert a family of static fonts into a single variable font, guided by a config and an audited pipeline.",
+  "description": "Open-source CLI that converts separate static font files (TTF or OTF) into one variable font.",
   "keywords": [
     "cli",
+    "font-converter",
     "fontmake",
     "fonts",
     "fonttools",
     "opentype",
+    "otf",
+    "static-fonts",
+    "ttf",
     "typography",
-    "variable-fonts"
+    "variable-font",
+    "variable-fonts",
+    "woff2"
   ],
   "homepage": "https://blode.co/static-to-variable",
   "bugs": {
