@@ -6,7 +6,7 @@
   "contextual": {
     "options": ["copy", "view", "chatgpt", "claude"]
   },
-  "description": "Turn separate font weight files into one variable font.",
+  "description": "Open-source CLI that converts separate static font files (TTF or OTF) into one variable font.",
   "metadata": {
     "timestamp": true
   },
