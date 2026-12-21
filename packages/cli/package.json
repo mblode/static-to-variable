@@ -1,6 +1,6 @@
 {
   "name": "static-to-variable",
-  "version": "0.6.2",
+  "version": "0.6.3",
   "description": "Open-source CLI that converts separate static font files (TTF or OTF) into one variable font.",
   "keywords": [
     "cli",
