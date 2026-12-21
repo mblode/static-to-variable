@@ -1,5 +1,11 @@
 # static-to-variable
 
+## 0.6.3
+
+### Patch Changes
+
+- af12b13: Say plainly in the README and npm metadata that this is an open-source CLI that converts separate static TTF or OTF files into one variable font, and when fontmake is the better choice.
+
 ## 0.6.2
 
 ### Patch Changes
