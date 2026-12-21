@@ -11,9 +11,11 @@ import { Button } from "@/components/ui/button";
 import { ZoneBreadcrumb } from "@/components/zone-breadcrumb";
 import {
   asset,
+  comparisonUrl,
   docsUrl,
   githubUrl,
   npmUrl,
+  productDescription,
   productName,
   quickstartUrl,
   siteUrl,
@@ -97,8 +99,7 @@ const JSON_LD = {
       about: { "@id": `${siteUrl}/#software` },
       author: { "@id": "https://blode.co/#person" },
       breadcrumb: { "@id": `${siteUrl}/#breadcrumb` },
-      description:
-        "Turn static font files into one variable font with every weight in between.",
+      description: productDescription,
       inLanguage: "en",
       isPartOf: { "@id": "https://blode.co/#website" },
       name: "Static to Variable: static fonts into one variable font",
@@ -113,11 +114,13 @@ const JSON_LD = {
       author: { "@id": "https://blode.co/#person" },
       codeRepository: githubUrl,
       description:
-        "A command-line pipeline that redraws a folder of static weights onto compatible outlines and interpolates them into one variable TTF and WOFF2, checking every glyph and leaving anything it cannot merge cleanly at a fixed weight.",
+        "Open-source CLI that converts separate static font files (TTF or OTF) into one variable font. It redraws each weight onto compatible outlines, builds a variable TTF and WOFF2, checks every glyph, and leaves anything it cannot merge cleanly at a fixed weight.",
+      license: "https://opensource.org/license/mit",
       name: productName,
       programmingLanguage: ["TypeScript", "Python"],
       publisher: { "@id": "https://blode.co/#organization" },
       runtimePlatform: ["Node.js", "Python"],
+      sameAs: npmUrl,
       url: siteUrl,
     },
     {
@@ -168,8 +171,9 @@ export default function Home() {
           Turn static fonts into one variable font.
         </h1>
         <p className="mt-6 max-w-[50ch] text-pretty text-lg text-muted-foreground leading-relaxed sm:text-xl">
-          Point it at a folder of thin, regular, and bold. Get one file with
-          every weight in between. Nothing leaves your machine.
+          An open-source CLI that converts separate static font files (TTF or
+          OTF) into one variable font, with every weight in between. Nothing
+          leaves your machine.
         </p>
         <div className="mt-8 flex flex-wrap gap-3">
           <Button asChild size="lg">
@@ -229,6 +233,22 @@ export default function Home() {
             </div>
           ))}
         </dl>
+        <p className="mt-12 max-w-[65ch] text-pretty text-muted-foreground leading-relaxed">
+          Already have a design source with matching outlines? Use fontmake. It
+          and fontTools.varLib don&apos;t redraw anything, so they need masters
+          that line up first. This is for when all you have is the finished
+          files. The result is a close match to your originals, not an identical
+          one, and the original hinting isn&apos;t kept.{" "}
+          <a
+            className="text-foreground underline decoration-foreground/30 underline-offset-4 transition-colors hover:decoration-foreground"
+            href={comparisonUrl}
+          >
+            When to use which
+          </a>
+          . Going from variable to static?{" "}
+          <code className="font-mono text-foreground text-sm">split</code> does
+          that.
+        </p>
       </Section>
 
       <Section id="showcase">

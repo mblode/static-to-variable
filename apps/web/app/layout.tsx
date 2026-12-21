@@ -3,7 +3,13 @@ import type { Metadata } from "next";
 import "./globals.css";
 import { Geist_Mono, Inter } from "next/font/google";
 
-import { ogSiteName, productName, siteUrl, twitterCreator } from "@/lib/config";
+import {
+  ogSiteName,
+  productDescription as description,
+  productName,
+  siteUrl,
+  twitterCreator,
+} from "@/lib/config";
 import { cn } from "@/lib/utils";
 
 const inter = Inter({
@@ -22,8 +28,6 @@ const geistMono = Geist_Mono({
 // old title said only what it does, so the one line search gives you never
 // mentioned what the thing is called.
 const title = "Static to Variable: static fonts into one variable font";
-const description =
-  "Turn static font files into one variable font with every weight in between. Point the CLI at thin, regular, and bold. Get TTF and WOFF2.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
