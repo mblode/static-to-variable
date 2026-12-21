@@ -1,8 +1,10 @@
 # static-to-variable
 
-Turn static fonts into one variable font.
+Turn static fonts into one variable font. An open-source CLI that converts separate static font files (TTF or OTF) into a single variable TTF and WOFF2.
 
 Got a font as thin, regular, and bold files? Point this at them and get back one file you can slide between. See rebuilt families at [blode.co/static-to-variable](https://blode.co/static-to-variable) — the CLI builds on your machine; nothing is uploaded.
+
+You can't just merge the files, because each weight is drawn separately and nothing lines up. This redraws them so they do. If you already have a design source with compatible masters, use fontmake instead: see [when to use which, and the limits](https://github.com/mblode/static-to-variable#when-to-use-this-and-when-to-use-fontmake).
 
 ## Quick start
 

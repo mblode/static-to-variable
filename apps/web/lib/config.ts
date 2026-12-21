@@ -39,7 +39,16 @@ export const ogSiteName = "Matthew Blode";
  */
 export const twitterCreator = "@mattblode";
 
+/**
+ * What it is, in literal words. The meta description and the JSON-LD both read
+ * this, and it opens with the same sentence as the npm `description`.
+ */
+export const productDescription =
+  "Open-source CLI that converts separate static font files (TTF or OTF) into one variable font with every weight in between. Get TTF and WOFF2.";
+
 export const githubUrl = "https://github.com/mblode/static-to-variable";
+/** The README section on fontmake, fontTools.varLib and the limits. */
+export const comparisonUrl = `${githubUrl}#when-to-use-this-and-when-to-use-fontmake`;
 export const npmUrl = "https://www.npmjs.com/package/static-to-variable";
 export const docsUrl = "https://static-to-variable.blode.md";
 
