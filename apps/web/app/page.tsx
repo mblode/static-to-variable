@@ -172,8 +172,9 @@ export default function Home() {
         </h1>
         <p className="mt-6 max-w-[50ch] text-pretty text-lg text-muted-foreground leading-relaxed sm:text-xl">
           An open-source CLI that converts separate static font files (TTF or
-          OTF) into one variable font, with every weight in between. Nothing
-          leaves your machine.
+          OTF) into one variable font, even when their outlines don&apos;t
+          match. fontmake needs outlines that already line up, so this redraws
+          them first, then runs fontmake for you. Nothing leaves your machine.
         </p>
         <div className="mt-8 flex flex-wrap gap-3">
           <Button asChild size="lg">
